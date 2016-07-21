@@ -1,5 +1,7 @@
 Data Structures
 - Arrays
+  . Remove/Change Elements: 
+  . Find Subarray/Subsequence: 
 - Linked Lists
 - Trees
 - Stacks
