@@ -1,6 +1,6 @@
 # Data Structures
 ## Arrays
--   Remove/Change Elements: 
+*   Remove/Change Elements: 
 *   Find Subarray/Subsequence: 
 ## Linked Lists
 ## Trees
